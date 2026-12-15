@@ -53,6 +53,10 @@
            fetch="https://github.com/ArcvelleOS"
            revision="vertex"/>
 
+  <remote  name="arcvelle-staging"
+           fetch="https://github.com/ArcvelleOS-Staging"
+           revision="vertex"/>
+
   <remote  name="arcvelle-priv"
            fetch="ssh://git@github.com/ArcvelleOS" />
 
