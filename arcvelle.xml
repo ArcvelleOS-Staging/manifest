@@ -3,7 +3,7 @@
 
   <!-- Build -->
   <remove-project name="platform/build_repo" />
-  <project path="build/make" name="android_build" remote="arcvelle">
+  <project path="build/make" name="android_build" remote="arcvelle-staging">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -12,22 +12,22 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
   <remove-project name="platform/build/release" />
-  <project path="build/release" name="android_build_release" remote="arcvelle" />
+  <project path="build/release" name="android_build_release" remote="arcvelle-staging" />
   <remove-project name="platform/build/soong" />
-  <project path="build/soong" name="android_build_soong" remote="arcvelle">
+  <project path="build/soong" name="android_build_soong" remote="arcvelle-staging">
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
 
   <!-- Core -->
   <remove-project name="platform/art" />
-  <project path="art" name="android_art" remote="arcvelle" />
+  <project path="art" name="android_art" remote="arcvelle-staging" />
   <remove-project name="platform/bionic" />
-  <project path="bionic" name="android_bionic" remote="arcvelle" />
+  <project path="bionic" name="android_bionic" remote="arcvelle-staging" />
 
   <!-- Device -->
   <remove-project name="device/qcom/common" />
-  <project path="device/qcom/common" name="android_device_qcom_common" remote="arcvelle">
+  <project path="device/qcom/common" name="android_device_qcom_common" remote="arcvelle-staging">
     <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk"/>
   </project>
 
@@ -53,25 +53,25 @@
   <remove-project name="platform/external/libppd" />
   <project path="external/libppd" name="android_external_libppd" remote="arcvelle" />
   <remove-project name="platform/external/skia" />
-  <project path="external/skia" name="android_external_skia" remote="arcvelle" />
+  <project path="external/skia" name="android_external_skia" remote="arcvelle-staging" />
   <remove-project name="platform/external/wpa_supplicant_8" />
-  <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="arcvelle" />
+  <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="arcvelle-staging" />
 
   <!-- Frameworks -->
   <remove-project name="platform/frameworks/av" />
-  <project path="frameworks/av" name="android_frameworks_av" remote="arcvelle" />
+  <project path="frameworks/av" name="android_frameworks_av" remote="arcvelle-staging" />
   <remove-project name="platform/frameworks/base" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="arcvelle" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="arcvelle-staging" />
   <remove-project name="platform/frameworks/libs/systemui" />
   <project path="frameworks/libs/systemui" name="android_frameworks_libs_systemui" remote="arcvelle" />
   <remove-project name="platform/frameworks/native" />
-  <project path="frameworks/native" name="android_frameworks_native" remote="arcvelle" />
+  <project path="frameworks/native" name="android_frameworks_native" remote="arcvelle-staging" />
   <remove-project name="platform/frameworks/opt/telephony" />
-  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="arcvelle" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="arcvelle-staging" />
 
   <!-- Hardware -->
   <remove-project name="platform/hardware/interfaces" />
-  <project path="hardware/interfaces" name="android_hardware_interfaces" remote="arcvelle" />
+  <project path="hardware/interfaces" name="android_hardware_interfaces" remote="arcvelle-staging" />
   <remove-project name="platform/hardware/nxp/nfc" />
   <project path="hardware/nxp/nfc" name="android_hardware_nxp_nfc" remote="arcvelle" />
   <remove-project name="platform/hardware/nxp/secure_element" />
@@ -80,22 +80,22 @@
   <project path="hardware/st/nfc" name="android_hardware_st_nfc" remote="arcvelle" />
 
   <!-- Manifest -->
-  <project path="manifest" name="manifest" remote="arcvelle" />
+  <project path="manifest" name="manifest" remote="arcvelle-staging" />
 
   <!-- Packages -->
-  <project path="packages/apps/aptxals" name="android_packages_apps_aptxals" remote="arcvelle" />
+  <project path="packages/apps/aptxals" name="android_packages_apps_aptxals" remote="arcvelle-staging" />
   <remove-project name="platform/packages/apps/Car/Settings" />
   <project path="packages/apps/Car/Settings" name="android_packages_apps_Car_Settings" remote="arcvelle" />
   <remove-project name="platform/packages/apps/ContactsPicker" />
   <project path="packages/apps/ContactsPicker" name="android_packages_apps_ContactsPicker" remote="arcvelle" />
   <remove-project name="platform/packages/apps/Launcher3" />
-  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="arcvelle" />
+  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="arcvelle-staging" />
   <project path="packages/apps/ParanoidSettings" name="android_packages_apps_ParanoidSettings" remote="arcvelle" />
-  <project path="packages/apps/ParanoidSystemUI" name="android_packages_apps_Paranoid_SystemUI" remote="arcvelle" />
+  <project path="packages/apps/ParanoidSystemUI" name="android_packages_apps_Paranoid_SystemUI" remote="arcvelle-staging" />
   <remove-project name="platform/packages/apps/Settings" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="arcvelle" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="arcvelle-staging" />
   <remove-project name="platform/packages/apps/ThemePicker" />
-  <project path="packages/apps/ThemePicker" name="android_packages_apps_ThemePicker" remote="arcvelle" />
+  <project path="packages/apps/ThemePicker" name="android_packages_apps_ThemePicker" remote="arcvelle-staging" />
   <remove-project name="platform/packages/apps/TV" />
   <project path="packages/apps/TV" name="android_packages_apps_TV" remote="arcvelle" />
   <remove-project name="platform/packages/apps/TvSettings" />
@@ -103,23 +103,23 @@
   <remove-project name="platform/packages/modules/adb" />
   <project path="packages/modules/adb" name="android_packages_modules_adb" remote="arcvelle" />
   <remove-project name="platform/packages/modules/Bluetooth" />
-  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="arcvelle" />
+  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="arcvelle-staging" />
   <remove-project name="platform/packages/modules/Connectivity" />
   <project path="packages/modules/Connectivity" name="android_packages_modules_Connectivity" remote="arcvelle" />
   <remove-project name="platform/packages/modules/Nfc" />
-  <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" remote="arcvelle" />
+  <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" remote="arcvelle-staging" />
   <remove-project name="platform/packages/modules/Telephony" />
   <project path="packages/modules/Telephony" name="android_packages_modules_Telephony" remote="arcvelle" />
   <remove-project name="platform/packages/modules/Uwb" />
   <project path="packages/modules/Uwb" name="android_packages_modules_Uwb" remote="arcvelle" />
   <remove-project name="platform/packages/modules/Wifi" />
-  <project path="packages/modules/Wifi" name="android_packages_modules_Wifi" remote="arcvelle" />
+  <project path="packages/modules/Wifi" name="android_packages_modules_Wifi" remote="arcvelle-staging" />
   <remove-project name="platform/packages/providers/ContactsProvider" />
   <project path="packages/providers/ContactsProvider" name="android_packages_providers_ContactsProvider" remote="arcvelle" />
   <remove-project name="platform/packages/providers/DownloadProvider" />
   <project path="packages/providers/DownloadProvider" name="android_packages_providers_DownloadProvider" remote="arcvelle" />
   <remove-project name="platform/packages/providers/MediaProvider" />
-  <project path="packages/providers/MediaProvider" name="android_packages_providers_MediaProvider" remote="arcvelle" />
+  <project path="packages/providers/MediaProvider" name="android_packages_providers_MediaProvider" remote="arcvelle-staging" />
   <remove-project name="platform/packages/providers/TelephonyProvider" />
   <project path="packages/providers/TelephonyProvider" name="android_packages_providers_TelephonyProvider" remote="arcvelle" />
   <remove-project name="platform/packages/services/BuiltInPrintService" />
@@ -127,29 +127,29 @@
   <remove-project name="platform/packages/services/Telecomm" />
   <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" remote="arcvelle" />
   <remove-project name="platform/packages/services/Telephony" />
-  <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="arcvelle" />
+  <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="arcvelle-staging" />
 
   <!-- System -->
   <remove-project name="platform/system/core" />
-  <project path="system/core" name="android_system_core" remote="arcvelle" />
+  <project path="system/core" name="android_system_core" remote="arcvelle-staging" />
   <remove-project name="platform/system/fs/fs_mgr" />
-  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="arcvelle" />
+  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="arcvelle-staging" />
   <remove-project name="platform/system/hardware/interfaces" />
-  <project path="system/hardware/interfaces" name="android_system_hardware_interfaces" remote="arcvelle" />
+  <project path="system/hardware/interfaces" name="android_system_hardware_interfaces" remote="arcvelle-staging" />
   <remove-project name="platform/system/libbase" />
-  <project path="system/libbase" name="android_system_libbase" remote="arcvelle" />
+  <project path="system/libbase" name="android_system_libbase" remote="arcvelle-staging" />
   <remove-project name="platform/system/libfmq" />
-  <project path="system/libfmq" name="android_system_libfmq" remote="arcvelle" />
+  <project path="system/libfmq" name="android_system_libfmq" remote="arcvelle-staging" />
   <remove-project name="platform/system/libhidl" />
-  <project path="system/libhidl" name="android_system_libhidl" remote="arcvelle" />
+  <project path="system/libhidl" name="android_system_libhidl" remote="arcvelle-staging" />
   <remove-project name="platform/system/libufdt" />
   <project path="system/libufdt" name="android_system_libufdt" remote="arcvelle" />
   <remove-project name="platform/system/media" />
   <project path="system/media" name="android_system_media" remote="arcvelle" />
   <remove-project name="platform/system/memory/libmeminfo" />
-  <project path="system/memory/libmeminfo" name="android_system_memory_libmeminfo" remote="arcvelle" />
+  <project path="system/memory/libmeminfo" name="android_system_memory_libmeminfo" remote="arcvelle-staging" />
   <remove-project name="platform/system/memory/lmkd" />
-  <project path="system/memory/lmkd" name="android_system_memory_lmkd" remote="arcvelle" />
+  <project path="system/memory/lmkd" name="android_system_memory_lmkd" remote="arcvelle-staging" />
   <remove-project name="platform/system/netd" />
   <project path="system/netd" name="android_system_netd" remote="arcvelle" />
   <remove-project name="platform/system/sepolicy" />
@@ -162,27 +162,27 @@
   <project path="system/zygote" name="android_system_zygote" remote="arcvelle" />
 
   <!-- Vendor -->
-  <project path="vendor/aospa" name="android_vendor_aospa" remote="arcvelle">
+  <project path="vendor/aospa" name="android_vendor_aospa" remote="arcvelle-staging">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
-  <project path="vendor/google/gms" name="android_vendor_google_gms" remote="arcvelle" clone-depth="1" />
-  <project path="vendor/google/pixel" name="android_vendor_google_pixel" remote="arcvelle" clone-depth="1" />
+  <project path="vendor/google/gms" name="android_vendor_google_gms" remote="arcvelle-staging" clone-depth="1" />
+  <project path="vendor/google/pixel" name="android_vendor_google_pixel" remote="arcvelle-staging" clone-depth="1" />
   <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="arcvelle" />
   <remove-project name="platform/vendor/qcom-opensource/display-commonsys-intf" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="android_vendor_qcom_opensource_commonsys-intf_display" remote="arcvelle" />
   <remove-project name="platform/vendor/qcom-opensource/bluetooth" />
-  <project path="vendor/qcom/opensource/commonsys/bluetooth" name="android_vendor_qcom-opensource_bluetooth-commonsys" remote="arcvelle" />
+  <project path="vendor/qcom/opensource/commonsys/bluetooth" name="android_vendor_qcom-opensource_bluetooth-commonsys" remote="arcvelle-staging" />
   <remove-project name="platform/vendor/qcom-opensource/interfaces" />
-  <project path="vendor/qcom/opensource/interfaces" name="android_vendor_qcom_opensource_interfaces" remote="arcvelle" />
+  <project path="vendor/qcom/opensource/interfaces" name="android_vendor_qcom_opensource_interfaces" remote="arcvelle-staging" />
   <remove-project name="platform/vendor/qcom-opensource/power" />
-  <project path="vendor/qcom/opensource/power" name="android_vendor_qcom-opensource_power" remote="arcvelle" />
+  <project path="vendor/qcom/opensource/power" name="android_vendor_qcom-opensource_power" remote="arcvelle-staging" />
 
   <!-- Additional projects -->
   <project path="external/ntfs-3g" name="LineageOS/android_external_ntfs-3g" remote="github" revision="lineage-24.0" />
-  <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="arcvelle" />
+  <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="arcvelle-staging" />
   <project path="packages/apps/ParanoidSense" name="android_packages_apps_ParanoidSense" remote="arcvelle" />
-  <project path="packages/apps/Pentas" name="android_packages_apps_Pentas" remote="arcvelle" />
-  <project path="packages/services/OmniJaws" name="android_packages_services_OmniJaws" remote="arcvelle" />
+  <project path="packages/apps/Pentas" name="android_packages_apps_Pentas" remote="arcvelle-staging" />
+  <project path="packages/services/OmniJaws" name="android_packages_services_OmniJaws" remote="arcvelle-staging" />
   <project path="vendor/bcr" name="Chaitanyakm/vendor_bcr" remote="github" revision="main" />
 
   <project remote="clo-la" name="platform/external/json-c" path="external/json-c" revision="44413d7813a4dfbdd99c81ed3b1ff420ec273045" upstream="refs/heads/ks-aosp-legacy-build-tools.lnx.1.0.r57-rel" groups="qcom-LA.UM.7.3-incoming,vendor,qc-common-sys-intf,vsdk_inc_L0,vsdk_inc_L1,vsdk_inc_L2,vsdk_inc_L3"/>
