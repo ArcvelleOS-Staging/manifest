@@ -83,7 +83,7 @@
   <project path="manifest" name="manifest" remote="arcvelle" />
 
   <!-- OTA -->
-  <project path="OTA" name="OTA" remote="arcvelle" revision="main" />
+  <project path="OTA" name="OTA" remote="arcvelle" />
 
   <!-- Packages -->
   <project path="packages/apps/aptxals" name="android_packages_apps_aptxals" remote="arcvelle" />
@@ -171,6 +171,7 @@
   <project path="vendor/aospa" name="android_vendor_aospa" remote="arcvelle">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
+  <project path="vendor/aospa/translations" name="android_vendor_aospa_translations" remote="arcvelle" />
   <project path="vendor/google/gms" name="android_vendor_google_gms" remote="arcvelle" clone-depth="1" />
   <project path="vendor/google/pixel" name="android_vendor_google_pixel" remote="arcvelle" clone-depth="1" />
   <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="arcvelle" />
