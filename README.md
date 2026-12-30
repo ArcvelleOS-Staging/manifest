@@ -42,7 +42,7 @@ cd WORKSPACE
 
 Initialize the manifest repository:
 ```bash
-repo init -u https://github.com/ArcvelleOS/manifest -b vertex --git-lfs
+repo init -u https://github.com/ArcvelleOS-Staging/manifest -b vertex --git-lfs
 ```
 
 ### Download the source tree
@@ -68,7 +68,7 @@ Specify projects by repository path or remote name.
 > [!WARNING]
 > Partial synchronization can cause build failures if changes span across projects.
 
-For example, specify `frameworks/base` or `ArcvelleOS/android_frameworks_base`:
+For example, specify `frameworks/base` or `ArcvelleOS-Staging/android_frameworks_base`:
 ```bash
 repo sync PROJECT
 ```
