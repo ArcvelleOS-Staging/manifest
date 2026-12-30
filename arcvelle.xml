@@ -158,6 +158,8 @@
   <project path="system/memory/lmkd" name="android_system_memory_lmkd" remote="arcvelle" />
   <remove-project name="platform/system/netd" />
   <project path="system/netd" name="android_system_netd" remote="arcvelle" />
+  <remove-project name="platform/system/security" />
+  <project path="system/security" name="android_system_security" remote="arcvelle" />
   <remove-project name="platform/system/sepolicy" />
   <project path="system/sepolicy" name="android_system_sepolicy" remote="arcvelle" />
   <remove-project name="platform/system/update_engine" />
